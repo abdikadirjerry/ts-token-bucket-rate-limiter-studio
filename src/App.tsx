@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { AlgorithmTradeoffCard } from './components/AlgorithmTradeoffCard';
 import { BucketReservoirCanvas } from './components/BucketReservoirCanvas';
 import { DecisionAndHeadersPanel } from './components/DecisionAndHeadersPanel';
 import { PolicyAndBurstDeck } from './components/PolicyAndBurstDeck';
@@ -63,6 +64,7 @@ export function App() {
         </div>
 
         <div className="flex flex-col gap-5 lg:col-span-8">
+          <AlgorithmTradeoffCard algorithm={policy.algorithm} />
           <BucketReservoirCanvas policy={policy} state={state} />
           <DecisionAndHeadersPanel decisions={state.decisions} />
         </div>
